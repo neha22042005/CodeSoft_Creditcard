@@ -36,6 +36,3 @@ Machine Learning project to detect fraudulent credit card transactions using **L
 * Accuracy: **~99%**
 * Good recall for fraud detection
 
-
-
-Your Name
